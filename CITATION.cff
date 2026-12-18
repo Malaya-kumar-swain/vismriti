@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Vismriti: consent, purpose limitation and right-to-erasure for RAG and AI agents under India's DPDP Act"
+authors:
+  - family-names: "Swain"
+    given-names: "Malaya Kumar"
+version: "0.1.1"
+date-released: "2026-11-16"
+license: Apache-2.0
+repository-code: "https://github.com/Malaya-kumar-swain/vismriti"
+url: "https://pypi.org/project/vismriti/"
+keywords:
+  - "DPDP"
+  - "privacy engineering"
+  - "RAG"
+  - "AI agents"
+  - "right to erasure"
